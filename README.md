@@ -1,6 +1,6 @@
 # 🌐 HTTP Web Proxy Server with Caching
 
-This project implements a small, single-threaded HTTP web proxy server in Python, designed to serve client requests and cache retrieved web objects to improve performance on subsequent requests. The proxy is built using Python's standard `socket` library and fulfills the requirements of the HTTP Web Proxy Server lab assignment.
+This project implements a small, single-threaded HTTP web proxy server in Python, designed to serve client requests and cache retrieved web objects to improve performance on subsequent requests. The proxy is built using Python's standard `socket` library and fulfills the requirements of the HTTP Web Proxy Server lab.
 
 ## ✨ Features and Functionality
 
